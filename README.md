@@ -45,6 +45,7 @@
 | [0283-move-zeroes](https://github.com/radhika756/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0704-binary-search](https://github.com/radhika756/Leetcode-Submission/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/radhika756/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/radhika756/Leetcode-Submission/tree/master/0867-transpose-matrix) |
@@ -370,6 +371,7 @@
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
+| [0704-binary-search](https://github.com/radhika756/Leetcode-Submission/tree/master/0704-binary-search) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/radhika756/Leetcode-Submission/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Heap (Priority Queue)
 |  |
