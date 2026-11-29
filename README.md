@@ -176,6 +176,7 @@
 | [0058-length-of-last-word](https://github.com/radhika756/Leetcode-Submission/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/radhika756/Leetcode-Submission/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/radhika756/Leetcode-Submission/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/radhika756/Leetcode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -318,6 +319,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
@@ -357,6 +359,7 @@
 | [0078-subsets](https://github.com/radhika756/Leetcode-Submission/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/radhika756/Leetcode-Submission/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/radhika756/Leetcode-Submission/tree/master/0113-path-sum-ii) |
+| [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 ## Queue
 |  |
 | ------- |
@@ -411,6 +414,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -434,6 +438,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
