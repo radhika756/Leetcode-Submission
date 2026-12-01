@@ -328,6 +328,7 @@
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -424,6 +425,7 @@
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
 ## Binary Tree
 |  |
 | ------- |
@@ -449,6 +451,7 @@
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -461,6 +464,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
 ## DP on Trees
 |  |
 | ------- |
