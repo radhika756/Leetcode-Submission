@@ -16,6 +16,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/radhika756/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/radhika756/Leetcode-Submission/tree/master/2235-add-two-integers) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/radhika756/Leetcode-Submission/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 ## Array
 |  |
 | ------- |
@@ -121,6 +122,7 @@
 | [1920-build-array-from-permutation](https://github.com/radhika756/Leetcode-Submission/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1929-concatenation-of-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/radhika756/Leetcode-Submission/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/radhika756/Leetcode-Submission/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 ## Two Pointers
 |  |
 | ------- |
