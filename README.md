@@ -348,6 +348,7 @@
 | [0437-path-sum-iii](https://github.com/radhika756/Leetcode-Submission/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
+| [0965-univalued-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0965-univalued-binary-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -446,6 +447,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
+| [0965-univalued-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -473,6 +475,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/radhika756/Leetcode-Submission/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
+| [0965-univalued-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -486,6 +489,7 @@
 | [0112-path-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0226-invert-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/radhika756/Leetcode-Submission/tree/master/0617-merge-two-binary-trees) |
+| [0965-univalued-binary-tree](https://github.com/radhika756/Leetcode-Submission/tree/master/0965-univalued-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
