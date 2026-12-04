@@ -47,6 +47,7 @@
 | [0410-split-array-largest-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0704-binary-search](https://github.com/radhika756/Leetcode-Submission/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/radhika756/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
@@ -89,6 +90,7 @@
 | [0217-contains-duplicate](https://github.com/radhika756/Leetcode-Submission/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/radhika756/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
 | [1512-number-of-good-pairs](https://github.com/radhika756/Leetcode-Submission/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/radhika756/Leetcode-Submission/tree/master/1748-sum-of-unique-elements) |
@@ -284,6 +286,7 @@
 | [0206-reverse-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0876-middle-of-the-linked-list) |
@@ -314,6 +317,7 @@
 | [0155-min-stack](https://github.com/radhika756/Leetcode-Submission/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/radhika756/Leetcode-Submission/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/radhika756/Leetcode-Submission/tree/master/0232-implement-queue-using-stacks) |
+| [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0707-design-linked-list) |
 ## Depth-First Search
@@ -515,5 +519,6 @@
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
