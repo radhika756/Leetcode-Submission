@@ -96,6 +96,7 @@
 | [0217-contains-duplicate](https://github.com/radhika756/Leetcode-Submission/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/radhika756/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/radhika756/Leetcode-Submission/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/radhika756/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
@@ -187,6 +188,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/radhika756/Leetcode-Submission/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/radhika756/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [1512-number-of-good-pairs](https://github.com/radhika756/Leetcode-Submission/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/radhika756/Leetcode-Submission/tree/master/1748-sum-of-unique-elements) |
 | [2206-divide-array-into-equal-pairs](https://github.com/radhika756/Leetcode-Submission/tree/master/2206-divide-array-into-equal-pairs) |
@@ -205,6 +207,7 @@
 | [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/radhika756/Leetcode-Submission/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/radhika756/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/radhika756/Leetcode-Submission/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/radhika756/Leetcode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
