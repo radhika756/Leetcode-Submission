@@ -55,6 +55,7 @@
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/radhika756/Leetcode-Submission/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
+| [1207-unique-number-of-occurrences](https://github.com/radhika756/Leetcode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/radhika756/Leetcode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/radhika756/Leetcode-Submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1470-shuffle-the-array) |
@@ -96,6 +97,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
+| [1207-unique-number-of-occurrences](https://github.com/radhika756/Leetcode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/radhika756/Leetcode-Submission/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/radhika756/Leetcode-Submission/tree/master/1748-sum-of-unique-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/radhika756/Leetcode-Submission/tree/master/2154-keep-multiplying-found-values-by-two) |
