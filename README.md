@@ -95,6 +95,7 @@
 | [0205-isomorphic-strings](https://github.com/radhika756/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/radhika756/Leetcode-Submission/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/radhika756/Leetcode-Submission/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/radhika756/Leetcode-Submission/tree/master/0290-word-pattern) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
@@ -202,6 +203,7 @@
 | [0205-isomorphic-strings](https://github.com/radhika756/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/radhika756/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
+| [0290-word-pattern](https://github.com/radhika756/Leetcode-Submission/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/radhika756/Leetcode-Submission/tree/master/2114-maximum-number-of-words-found-in-sentences) |
