@@ -12,6 +12,7 @@
 | [0231-power-of-two](https://github.com/radhika756/Leetcode-Submission/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/radhika756/Leetcode-Submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/radhika756/Leetcode-Submission/tree/master/0342-power-of-four) |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/radhika756/Leetcode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/radhika756/Leetcode-Submission/tree/master/1512-number-of-good-pairs) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/radhika756/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -54,6 +55,7 @@
 | [0724-find-pivot-index](https://github.com/radhika756/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/radhika756/Leetcode-Submission/tree/master/0867-transpose-matrix) |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/radhika756/Leetcode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/radhika756/Leetcode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -179,6 +181,7 @@
 | [0217-contains-duplicate](https://github.com/radhika756/Leetcode-Submission/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/radhika756/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/radhika756/Leetcode-Submission/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/radhika756/Leetcode-Submission/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -272,6 +275,7 @@
 | [0053-maximum-subarray](https://github.com/radhika756/Leetcode-Submission/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/radhika756/Leetcode-Submission/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/radhika756/Leetcode-Submission/tree/master/0169-majority-element) |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -415,6 +419,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/radhika756/Leetcode-Submission/tree/master/0023-merge-k-sorted-lists) |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 ## Merge Sort
 |  |
 | ------- |
@@ -546,4 +551,16 @@
 | ------- |
 | [0705-design-hashset](https://github.com/radhika756/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
