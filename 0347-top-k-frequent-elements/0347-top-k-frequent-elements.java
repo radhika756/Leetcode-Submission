@@ -1,4 +1,5 @@
- class pair implements Comparable<pair>{
+class Solution {
+     class pair implements Comparable<pair>{
     int ele;
     int val;
     pair(int ele,int val){
@@ -9,7 +10,6 @@
         return this.val-that.val;
     }
 }
-class Solution {
     public int[] topKFrequent(int[] nums, int k) {
         HashMap<Integer,Integer> map=new HashMap<>();
 
