@@ -54,6 +54,7 @@
 | [0706-design-hashmap](https://github.com/radhika756/Leetcode-Submission/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/radhika756/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/radhika756/Leetcode-Submission/tree/master/0867-transpose-matrix) |
 | [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
@@ -414,6 +415,7 @@
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/radhika756/Leetcode-Submission/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/radhika756/Leetcode-Submission/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Heap (Priority Queue)
 |  |
@@ -563,4 +565,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
