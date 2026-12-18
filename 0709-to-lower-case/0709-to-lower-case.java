@@ -1,10 +1,11 @@
 class Solution {
     public String toLowerCase(String s) {
-        String ans="";
+        //String ans="";
+        StringBuilder sb = new StringBuilder();
         for(int i=0;i<s.length();i++){
-           char ch=Character.toLowerCase( s.charAt(i));
-           ans=ans+ch;
+           char ch=Character.toLowerCase(s.charAt(i));
+           sb.append(ch);
         }
-        return ans;
+        return sb.toString();
     }
 }
