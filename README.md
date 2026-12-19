@@ -58,6 +58,7 @@
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/radhika756/Leetcode-Submission/tree/master/0867-transpose-matrix) |
+| [0896-monotonic-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0896-monotonic-array) |
 | [0973-k-closest-points-to-origin](https://github.com/radhika756/Leetcode-Submission/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/radhika756/Leetcode-Submission/tree/master/1046-last-stone-weight) |
