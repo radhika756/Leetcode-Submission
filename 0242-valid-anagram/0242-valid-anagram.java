@@ -7,11 +7,11 @@ class Solution {
         }
         for(int i=0;i<t.length();i++){
             if(!map.containsKey(t.charAt(i))) return false;
-                map.put(t.charAt(i),map.get(t.charAt(i))-1);
+            map.put(t.charAt(i),map.get(t.charAt(i))-1);
         }
-        for(int val : map.values()){
-    if(val != 0) return false;
-}
-return true;
+        for(int i : map.values()){
+            if(i!=0) return false;
+        }
+        return true;
     }
 }
