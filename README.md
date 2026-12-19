@@ -89,6 +89,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/radhika756/Leetcode-Submission/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3046-split-the-array](https://github.com/radhika756/Leetcode-Submission/tree/master/3046-split-the-array) |
 | [3151-special-array-i](https://github.com/radhika756/Leetcode-Submission/tree/master/3151-special-array-i) |
+| [3467-transform-array-by-parity](https://github.com/radhika756/Leetcode-Submission/tree/master/3467-transform-array-by-parity) |
 ## Hash Table
 |  |
 | ------- |
@@ -198,6 +199,7 @@
 | [2154-keep-multiplying-found-values-by-two](https://github.com/radhika756/Leetcode-Submission/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/radhika756/Leetcode-Submission/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2418-sort-the-people](https://github.com/radhika756/Leetcode-Submission/tree/master/2418-sort-the-people) |
+| [3467-transform-array-by-parity](https://github.com/radhika756/Leetcode-Submission/tree/master/3467-transform-array-by-parity) |
 ## Counting
 |  |
 | ------- |
@@ -210,6 +212,7 @@
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/radhika756/Leetcode-Submission/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/radhika756/Leetcode-Submission/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [3046-split-the-array](https://github.com/radhika756/Leetcode-Submission/tree/master/3046-split-the-array) |
+| [3467-transform-array-by-parity](https://github.com/radhika756/Leetcode-Submission/tree/master/3467-transform-array-by-parity) |
 ## String
 |  |
 | ------- |
