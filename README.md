@@ -75,6 +75,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/radhika756/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/radhika756/Leetcode-Submission/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/radhika756/Leetcode-Submission/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/radhika756/Leetcode-Submission/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -169,6 +170,7 @@
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -238,6 +240,7 @@
 | [0383-ransom-note](https://github.com/radhika756/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [0709-to-lower-case](https://github.com/radhika756/Leetcode-Submission/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/radhika756/Leetcode-Submission/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/radhika756/Leetcode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/radhika756/Leetcode-Submission/tree/master/2259-remove-digit-from-number-to-maximize-result) |
