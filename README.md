@@ -19,6 +19,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/radhika756/Leetcode-Submission/tree/master/2235-add-two-integers) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/radhika756/Leetcode-Submission/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
+| [3894-traffic-signal-color](https://github.com/radhika756/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -150,6 +151,7 @@
 | [1929-concatenation-of-array](https://github.com/radhika756/Leetcode-Submission/tree/master/1929-concatenation-of-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/radhika756/Leetcode-Submission/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/radhika756/Leetcode-Submission/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
+| [3894-traffic-signal-color](https://github.com/radhika756/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -255,6 +257,7 @@
 | [2399-check-distances-between-same-letters](https://github.com/radhika756/Leetcode-Submission/tree/master/2399-check-distances-between-same-letters) |
 | [2418-sort-the-people](https://github.com/radhika756/Leetcode-Submission/tree/master/2418-sort-the-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhika756/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/radhika756/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
