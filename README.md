@@ -172,6 +172,7 @@
 | [0234-palindrome-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/radhika756/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0345-reverse-vowels-of-a-string) |
 | [0832-flipping-an-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/radhika756/Leetcode-Submission/tree/master/0876-middle-of-the-linked-list) |
@@ -245,6 +246,7 @@
 | [0257-binary-tree-paths](https://github.com/radhika756/Leetcode-Submission/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/radhika756/Leetcode-Submission/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/radhika756/Leetcode-Submission/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/radhika756/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [0709-to-lower-case](https://github.com/radhika756/Leetcode-Submission/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/radhika756/Leetcode-Submission/tree/master/0844-backspace-string-compare) |
