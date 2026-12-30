@@ -1,7 +1,12 @@
 class Solution {
-    public int fib(int n) {
-      //  if(n==0) return 0;
+
+    int fibo(int n,Integer dp[]){
         if(n<=1) return n;
-        return fib(n-1)+fib(n-2);
+        if(dp[n]!=null) return dp[n];
+        return dp[n]=fibo(n-1,dp)+fibo(n-2,dp);
+    }
+    public int fib(int n) {
+        Integer dp[]=new Integer[n+1];
+        return fibo(n,dp);
     }
 }
