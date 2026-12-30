@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/radhika756/Leetcode-Submission/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/radhika756/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/radhika756/Leetcode-Submission/tree/master/0048-rotate-image) |
+| [0070-climbing-stairs](https://github.com/radhika756/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/radhika756/Leetcode-Submission/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/radhika756/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/radhika756/Leetcode-Submission/tree/master/0231-power-of-two) |
@@ -298,6 +299,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/radhika756/Leetcode-Submission/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/radhika756/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/radhika756/Leetcode-Submission/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/radhika756/Leetcode-Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0410-split-array-largest-sum](https://github.com/radhika756/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
@@ -645,5 +647,6 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/radhika756/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/radhika756/Leetcode-Submission/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
